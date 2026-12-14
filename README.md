@@ -1,6 +1,6 @@
-# JAZZ Icecream Shop
+# JAZZLENSON ICECREAM
 
-Website for JAZZ Icecream Shop, Chennai: a single static page with the menu, party packs, testimonials and contact details.
+Website for JAZZLENSON ICECREAM, Chennai: a single static page with the menu, party packs, testimonials and contact details.
 
 ## Files
 
